@@ -1,0 +1,60 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Nguyet",
+      "email": "admin@blog.local",
+      "password_hash": "0422e9e7dcb2f68114569910c97c9d74:be63dfe1ab22480e6d0d0c428e200c4ce42edbc5a431f451ebcceb2b55fbc7954ce53352ac0b54958c4bfb2c91fac6218fc227c3bc7100aa6158866e647eb218",
+      "role": "admin",
+      "created_at": "2026-03-30T04:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Tac gia demo",
+      "email": "author@blog.local",
+      "password_hash": "fee805f66dc81b62cf3d2ed338f70a0c:a9e5d9d5e8fa905d50d2240a750e286106536c133cfc417fc52b1f0795299e8d541e35bdc68d90b708dc7a959b00a93f415aebca67a52b153935f4de0070f949",
+      "role": "author",
+      "created_at": "2026-03-30T04:30:00.000Z"
+    }
+  ],
+  "sessions": [],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Một ngày bình yên",
+      "excerpt": "Giữ cho lòng mình một khoảng lặng giữa nhịp sống vội vàng.",
+      "content": "Có những ngày mình chỉ muốn ngồi yên, pha một tách trà và nhìn nắng đổ lên bậc cửa. Hóa ra bình yên không phải là nơi không có tiếng ồn, mà là nơi lòng mình không còn chao đảo.",
+      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80",
+      "category": "Tản văn",
+      "slug": "mot-ngay-binh-yen",
+      "status": "published",
+      "author_id": 2,
+      "created_at": "2026-03-30T04:30:00.000Z",
+      "updated_at": "2026-03-30T04:30:00.000Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "post_id": 1,
+      "user_id": 2,
+      "author": "Tac gia demo",
+      "content": "Bình yên đôi khi chỉ là được thở chậm lại.",
+      "status": "published",
+      "created_at": "2026-03-30T04:35:00.000Z"
+    }
+  ],
+  "about": {
+    "id": 1,
+    "badge": "Giới thiệu",
+    "title": "Minh Nguyệt",
+    "highlight": "Nguyệt",
+    "description_1": "Chào mọi người, mình là Minh Nguyệt — người dùng con chữ để kể lại những khoảng lặng, những điều chưa kịp nói và cả những ngày bình thường nhưng vẫn đáng nhớ.",
+    "description_2": "Mình có thói quen giữ lại mọi thứ bằng câu chữ: một buổi chiều nhiều nắng, một lời nói làm lòng chùng xuống, một niềm vui nhỏ đến bất ngờ. Blog này là nơi mình gom lại những điều ấy.",
+    "description_3": "Nếu bạn cũng từng muốn đi chậm một chút giữa rất nhiều bộn bề, hy vọng bạn sẽ tìm thấy chút đồng cảm ở đây.",
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1000&q=80",
+    "button_text": "Nói chuyện với Nguyệt",
+    "button_link": "#contact",
+    "updated_at": "2026-03-30T04:35:00.000Z"
+  }
+}

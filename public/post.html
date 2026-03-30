@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi tiết bài viết</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-slate-800">
+  <div class="mx-auto max-w-4xl px-6 py-10">
+    <div class="mb-6 flex items-center justify-between gap-4">
+      <a href="/" class="text-pink-500 hover:text-pink-600">← Quay lại trang chủ</a>
+      <div id="headerActions"></div>
+    </div>
+    <article id="postDetail" class="rounded-[2rem] bg-white p-8 shadow-lg"></article>
+
+    <section class="mt-10 rounded-[2rem] bg-white p-8 shadow-lg">
+      <div class="mb-6 flex items-center justify-between">
+        <h2 class="text-2xl font-bold">Bình luận</h2>
+        <span id="commentCount" class="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-600">0 bình luận</span>
+      </div>
+      <form id="commentForm" class="mb-8 space-y-4">
+        <textarea id="commentContent" rows="4" placeholder="Viết bình luận..." class="w-full rounded-2xl border px-4 py-3"></textarea>
+        <button class="rounded-xl bg-pink-500 px-5 py-3 font-medium text-white">Gửi bình luận</button>
+      </form>
+      <div id="commentHint" class="mb-6 rounded-2xl bg-amber-50 p-4 text-amber-700 hidden"></div>
+      <div id="comments" class="space-y-4"></div>
+    </section>
+  </div>
+  <script src="/app.js"></script>
+  <script>
+    setupHeader();
+    loadPostPage();
+  </script>
+</body>
+</html>

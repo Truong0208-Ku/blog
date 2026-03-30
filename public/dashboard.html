@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard tác giả</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-100 text-slate-800">
+  <div class="mx-auto max-w-6xl px-6 py-10">
+    <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-pink-500">Dashboard</p>
+        <h1 class="text-3xl font-bold">Viết bài với tài khoản tác giả</h1>
+      </div>
+      <div id="headerActions"></div>
+    </div>
+
+    <div id="roleNote" class="mb-6 rounded-2xl bg-white p-4 text-slate-600 shadow"></div>
+
+    <div class="grid gap-8 lg:grid-cols-[1.05fr_0.95fr]">
+      <section class="rounded-[2rem] bg-white p-6 shadow-lg">
+        <div class="mb-6 flex items-center justify-between">
+          <h2 class="text-2xl font-bold">Tạo / sửa bài viết</h2>
+          <button onclick="resetPostForm()" type="button" class="rounded-full bg-slate-100 px-4 py-2 text-sm">Làm mới</button>
+        </div>
+        <form id="postForm" class="space-y-4">
+          <input type="hidden" id="postId" />
+          <input id="title" type="text" placeholder="Tiêu đề" class="w-full rounded-2xl border px-4 py-3" required />
+          <input id="excerpt" type="text" placeholder="Mô tả ngắn" class="w-full rounded-2xl border px-4 py-3" />
+          <div class="grid gap-4 md:grid-cols-2">
+            <input id="image" type="text" placeholder="Link ảnh" class="w-full rounded-2xl border px-4 py-3" />
+            <input id="category" type="text" placeholder="Danh mục" class="w-full rounded-2xl border px-4 py-3" />
+          </div>
+          <select id="status" class="w-full rounded-2xl border px-4 py-3">
+            <option value="published">Xuất bản</option>
+            <option value="draft">Bản nháp</option>
+          </select>
+          <textarea id="content" rows="10" placeholder="Nội dung bài viết" class="w-full rounded-2xl border px-4 py-3" required></textarea>
+          <button class="rounded-2xl bg-pink-500 px-5 py-3 font-medium text-white">Lưu bài viết</button>
+        </form>
+        <p id="postFormMessage" class="mt-4 text-sm"></p>
+      </section>
+
+      <section class="rounded-[2rem] bg-white p-6 shadow-lg">
+        <div class="mb-6 flex items-center justify-between">
+          <h2 class="text-2xl font-bold">Bài viết của tôi</h2>
+          <span id="myPostCount" class="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-600">0</span>
+        </div>
+        <div id="myPosts" class="space-y-4"></div>
+      </section>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+  <script>
+    setupHeader();
+    setupDashboardPage();
+  </script>
+</body>
+</html>

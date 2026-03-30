@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Đăng ký</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="flex min-h-screen items-center justify-center bg-stone-100 px-6">
+  <div class="w-full max-w-md rounded-[2rem] bg-white p-8 shadow-xl">
+    <a href="/" class="mb-6 inline-block text-pink-500">← Về trang chủ</a>
+    <h1 class="mb-2 text-3xl font-bold">Tạo tài khoản tác giả</h1>
+    <p class="mb-6 text-slate-500">Tài khoản mới mặc định là role <b>author</b>, có thể tạo bài nhưng không vào admin.</p>
+    <form id="registerForm" class="space-y-4">
+      <input id="name" type="text" placeholder="Họ tên" class="w-full rounded-2xl border px-4 py-3" required />
+      <input id="email" type="email" placeholder="Email" class="w-full rounded-2xl border px-4 py-3" required />
+      <input id="password" type="password" placeholder="Mật khẩu" class="w-full rounded-2xl border px-4 py-3" required />
+      <button class="w-full rounded-2xl bg-pink-500 py-3 font-medium text-white">Đăng ký</button>
+    </form>
+    <p class="mt-4 text-sm text-slate-500">Đã có tài khoản? <a href="/login.html" class="text-pink-500">Đăng nhập</a></p>
+    <p id="formMessage" class="mt-4 text-sm"></p>
+  </div>
+  <script src="/app.js"></script>
+  <script>setupRegisterPage();</script>
+</body>
+</html>

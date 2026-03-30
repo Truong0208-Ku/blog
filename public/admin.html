@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-100 text-slate-800">
+  <div class="mx-auto max-w-7xl px-6 py-10">
+    <div class="mb-8 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+      <div>
+        <p class="mb-2 text-sm font-semibold uppercase tracking-[0.2em] text-pink-500">Admin</p>
+        <h1 class="text-3xl font-bold">Quản trị toàn bộ blog</h1>
+      </div>
+      <div id="headerActions"></div>
+    </div>
+
+    <div class="grid gap-8 xl:grid-cols-2">
+      <section class="rounded-[2rem] bg-white p-6 shadow-lg">
+        <div class="mb-6 flex items-center justify-between">
+          <h2 class="text-2xl font-bold">Phần giới thiệu</h2>
+          <button onclick="clearAboutSection()" class="rounded-full bg-red-50 px-4 py-2 text-sm text-red-600">Làm trống</button>
+        </div>
+        <form id="aboutForm" class="grid gap-4 md:grid-cols-2">
+          <input id="aboutBadge" placeholder="Badge" class="rounded-2xl border px-4 py-3" />
+          <input id="aboutTitle" placeholder="Tiêu đề" class="rounded-2xl border px-4 py-3" />
+          <input id="aboutHighlight" placeholder="Highlight" class="rounded-2xl border px-4 py-3" />
+          <input id="aboutImage" placeholder="Link ảnh" class="rounded-2xl border px-4 py-3" />
+          <textarea id="aboutDescription1" rows="3" class="md:col-span-2 rounded-2xl border px-4 py-3" placeholder="Đoạn 1"></textarea>
+          <textarea id="aboutDescription2" rows="3" class="md:col-span-2 rounded-2xl border px-4 py-3" placeholder="Đoạn 2"></textarea>
+          <textarea id="aboutDescription3" rows="3" class="md:col-span-2 rounded-2xl border px-4 py-3" placeholder="Đoạn 3"></textarea>
+          <input id="aboutButtonText" placeholder="Text nút" class="rounded-2xl border px-4 py-3" />
+          <input id="aboutButtonLink" placeholder="Link nút" class="rounded-2xl border px-4 py-3" />
+          <button class="md:col-span-2 rounded-2xl bg-pink-500 px-5 py-3 font-medium text-white">Lưu phần giới thiệu</button>
+        </form>
+        <p id="aboutMessage" class="mt-4 text-sm"></p>
+      </section>
+
+      <section class="rounded-[2rem] bg-white p-6 shadow-lg">
+        <div class="mb-6 flex items-center justify-between">
+          <h2 class="text-2xl font-bold">Người dùng</h2>
+          <span id="userCount" class="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-600">0</span>
+        </div>
+        <div id="adminUsers" class="space-y-4"></div>
+      </section>
+
+      <section class="rounded-[2rem] bg-white p-6 shadow-lg xl:col-span-2">
+        <div class="mb-6 flex items-center justify-between">
+          <h2 class="text-2xl font-bold">Tất cả bài viết</h2>
+          <span id="adminPostCount" class="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-600">0</span>
+        </div>
+        <div id="adminPosts" class="space-y-4"></div>
+      </section>
+
+      <section class="rounded-[2rem] bg-white p-6 shadow-lg xl:col-span-2">
+        <div class="mb-6 flex items-center justify-between">
+          <h2 class="text-2xl font-bold">Bình luận</h2>
+          <span id="adminCommentCount" class="rounded-full bg-pink-50 px-3 py-1 text-sm text-pink-600">0</span>
+        </div>
+        <div id="adminComments" class="space-y-4"></div>
+      </section>
+    </div>
+  </div>
+  <script src="/app.js"></script>
+  <script>
+    setupHeader();
+    setupAdminPage();
+  </script>
+</body>
+</html>

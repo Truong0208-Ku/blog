@@ -1,0 +1,10 @@
+{
+  "name": "chuyen-cua-nguyet-blog",
+  "version": "1.0.0",
+  "description": "Blog CRUD bai viet va binh luan",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
